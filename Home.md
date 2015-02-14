@@ -26,5 +26,6 @@
 * A function must return a value. The return value is whatever the last line of the function evaluates to and must match the specified type
 * `string` is NOT a c-string where the last character is a null character `\0`. `string` is a p-string where the first byte of the array is the size of the string
 * Pointer arithmetic is possible and simplified. For every increment or deincrement of the pointer variable, it will move the pointer according to the size of the type (`int`: 32 bits, `double`: 64 bits, `char` 8 bits)
+* New binary or unary operators can be defined. To define `lval OP rval`, it would look like: `func binaryOP(type lval, type rval) -> int {}` where `OP` is the character of the operator and `type` is the type of the operands.
 
 
