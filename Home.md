@@ -22,6 +22,15 @@
 * `^variable` : Gets the address of `variable`. Similar to C's `&`
 * `@ptr` : The dereference operator. Gets the value stored at `ptr`
 
+## Casting
+* Casting is done implicitly by creating a new variable of the destination type and assigning the variable to be cast to it 
+```
+int a = 4
+double b
+b = a       #Casts "a" to a double
+```
+*Casting can only be done from `double`->`int` or from `int`->`double`
+
 ## Notes:
 * A function must return a value. The return value is whatever the last line of the function evaluates to and must match the specified type
 * `string` is NOT a c-string where the last character is a null character `\0`. `string` is a p-string where the first byte of the array is the size of the string
