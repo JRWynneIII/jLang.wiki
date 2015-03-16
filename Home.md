@@ -29,7 +29,7 @@ int a = 4
 double b
 b = a       #Casts "a" to a double
 ```
-*Casting can only be done from `double`->`int` or from `int`->`double`
+* Casting can only be done from `double`->`int` or from `int`->`double`
 
 ## Notes:
 * A function must return a value. The return value is whatever the last line of the function evaluates to and must match the specified type
