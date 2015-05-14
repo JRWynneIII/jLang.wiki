@@ -31,10 +31,24 @@ b = a       #Casts "a" to a double
 ```
 * Casting can only be done from `double`->`int` or from `int`->`double`
 
+## Arrays
+* Arrays can be allocated only on the stack at this point. To allocate an array of 10 `int`s: `int[10] array`
+* The `[]` indexing operator will return the POINTER to the value at that index NOT the value. In order to access the value, the dereference operator must be used `@array[i]`
+* To get a pointer to the array use: `array[]` or `array[0]` which will return a pointer of the appropriate type (for instance `int^`). The first option is provided as a shorthand/more readable option.
+
 ## Notes:
 * A function must return a value. The return value is whatever the last line of the function evaluates to and must match the specified type
 * `string` is NOT a c-string where the last character is a null character `\0`. `string` is a p-string where the first byte of the array is the size of the string
-* Pointer arithmetic is possible and simplified. For every increment or deincrement of the pointer variable, it will move the pointer according to the size of the type (`int`: 32 bits, `double`: 64 bits, `char` 8 bits)
-* New binary or unary operators can be defined. To define `lval OP rval`, it would look like: `func binaryOP(type lval, type rval) -> int {}` where `OP` is the character of the operator and `type` is the type of the operands.
-
-
+* Pointer arithmetic is possible and simplified. For every increment or deincrement of the pointer variable, it will move the pointer according to the size of the type (`int`: 32 bits, `double`: 64 bits, `char` 8 bits). It is also possible to do pointer arithmetic by using the index operator:
+```
+int[10] array
+array[3] = 42
+printf("%d",@array[3])
+int^ ptr = arr[]
+printf("%d",@ptr[3])
+```
+This will give the result:
+```
+42
+42
+```
