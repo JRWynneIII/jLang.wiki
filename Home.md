@@ -32,9 +32,10 @@ b = a       #Casts "a" to a double
 * Casting can only be done from `double`->`int` or from `int`->`double`
 
 ## Arrays
-* Arrays can be allocated only on the stack at this point. To allocate an array of 10 `int`s: `int[10] array`
+* Arrays can be allocated only on the stack at this point. To allocate an array of 10 `int`s use: `int[10] array`
 * The `[]` indexing operator will return the POINTER to the value at that index NOT the value. In order to access the value, the dereference operator must be used `@array[i]`
-* To get a pointer to the array use: `array[]` or `array[0]` which will return a pointer of the appropriate type (for instance `int^`). The first option is provided as a shorthand/more readable option.
+* All array variables/accesses are pointers and must be specifically dereferenced. This is so that there is no unintentional copying/duplicating of arrays, for instance when passing an array to a function. This will cut down on the amount of memory used in an application.
+* To get a pointer to the array itself, use: `array[]` or `array[0]` which will return a pointer of the appropriate type (for instance `int^`). The first option is provided as a shorthand/more readable option.
 
 ## Notes:
 * A function must return a value. The return value is whatever the last line of the function evaluates to and must match the specified type
