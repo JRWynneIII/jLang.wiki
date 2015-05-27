@@ -53,3 +53,11 @@ This will give the result:
 42
 42
 ```
+## Coming soon...
+* Lambda Expressions
+* Objects using the `class` keyword
+* A full port of the MPI library!
+* Meta-Variables. Used to define either command-line arguments in the source so that compiling the code is as easy as launching `jlangc source.jl` or they can be reassigned a value from the commandline when compiling (think `config const` from Chapel)
+* A more robust standard library
+* Safe pointers
+* Implicit/automatic acceleration/parallelization of functions/loops/etc/
